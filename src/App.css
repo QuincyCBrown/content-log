@@ -1,0 +1,159 @@
+:root {
+  --bg: #120E14;
+  --surface: #1C1620;
+  --line: #2E2634;
+  --silver: #E8E6EA;
+  --silver-soft: #A8A2AF;
+  --purple: #7E35BF;
+  --blue: #4367E6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--silver);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 48px 20px 80px;
+}
+
+.page-header h1 {
+  font-size: 2.2rem;
+  margin: 0;
+  background: linear-gradient(90deg, var(--purple), var(--blue));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  color: var(--silver-soft);
+  margin-top: 6px;
+}
+
+.add-form {
+  display: flex;
+  gap: 10px;
+  margin: 28px 0;
+  flex-wrap: wrap;
+}
+
+.add-form input[type='text'] {
+  flex: 1;
+  min-width: 180px;
+}
+
+.add-form input,
+.add-form select {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--silver);
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.add-form button {
+  background: linear-gradient(90deg, var(--purple), var(--blue));
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.entry-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.empty-state {
+  color: var(--silver-soft);
+  padding: 20px 0;
+  font-style: italic;
+}
+
+.entry-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.entry-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.entry-idea {
+  font-weight: 600;
+}
+
+.entry-meta {
+  color: var(--silver-soft);
+  font-size: 0.8rem;
+}
+
+.entry-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-pill {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--silver);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.status-idea {
+  border-color: var(--silver-soft);
+}
+
+.status-drafting {
+  border-color: var(--blue);
+  color: #9db4f5;
+}
+
+.status-posted {
+  border-color: var(--purple);
+  background: rgba(126, 53, 191, 0.2);
+  color: #d0a9f5;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: var(--silver-soft);
+  font-size: 1.2rem;
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px 8px;
+}
+
+.delete-btn:hover {
+  color: #ff6b6b;
+}
